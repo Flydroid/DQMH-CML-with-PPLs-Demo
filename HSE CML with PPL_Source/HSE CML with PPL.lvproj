@@ -60,6 +60,7 @@
 		<Item Name="LICENSE" Type="Document" URL="../../LICENSE"/>
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="vi.lib" Type="Folder">
+				<Item Name="1D String Array to Delimited String.vi" Type="VI" URL="/&lt;vilib&gt;/AdvancedString/1D String Array to Delimited String.vi"/>
 				<Item Name="8.6CompatibleGlobalVar.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/config.llb/8.6CompatibleGlobalVar.vi"/>
 				<Item Name="Acquire Semaphore.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/semaphor.llb/Acquire Semaphore.vi"/>
 				<Item Name="AddNamedRendezvousPrefix.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/rendezvs.llb/AddNamedRendezvousPrefix.vi"/>
@@ -268,6 +269,167 @@
 			</Item>
 		</Item>
 		<Item Name="Build Specifications" Type="Build">
+			<Property Name="NI.SortType" Type="Int">3</Property>
+			<Item Name="Settings Editor PPL" Type="Packed Library">
+				<Property Name="Bld_autoIncrement" Type="Bool">true</Property>
+				<Property Name="Bld_buildCacheID" Type="Str">{7AD15990-E133-4F9E-9462-5F721F86B64D}</Property>
+				<Property Name="Bld_buildSpecName" Type="Str">Settings Editor PPL</Property>
+				<Property Name="Bld_excludeDependentPPLs" Type="Bool">true</Property>
+				<Property Name="Bld_excludeLibraryItems" Type="Bool">true</Property>
+				<Property Name="Bld_excludePolymorphicVIs" Type="Bool">true</Property>
+				<Property Name="Bld_localDestDir" Type="Path">../builds/EXE/HSE CML with PPL_Exe/Modules</Property>
+				<Property Name="Bld_localDestDirType" Type="Str">relativeToCommon</Property>
+				<Property Name="Bld_modifyLibraryFile" Type="Bool">true</Property>
+				<Property Name="Bld_previewCacheID" Type="Str">{4FFD5AAC-9C51-434E-B7BA-CFE435463F13}</Property>
+				<Property Name="Bld_version.major" Type="Int">1</Property>
+				<Property Name="Destination[0].destName" Type="Str">Settings Editor.lvlibp</Property>
+				<Property Name="Destination[0].path" Type="Path">../builds/EXE/HSE CML with PPL_Exe/Modules/Settings Editor.lvlibp</Property>
+				<Property Name="Destination[0].preserveHierarchy" Type="Bool">true</Property>
+				<Property Name="Destination[0].type" Type="Str">App</Property>
+				<Property Name="Destination[1].destName" Type="Str">Support Directory</Property>
+				<Property Name="Destination[1].path" Type="Path">../builds/EXE/HSE CML with PPL_Exe/Modules</Property>
+				<Property Name="DestinationCount" Type="Int">2</Property>
+				<Property Name="PackedLib_callersAdapt" Type="Bool">true</Property>
+				<Property Name="Source[0].itemID" Type="Str">{3E9D1580-A5B8-4B80-9194-496D22939FB5}</Property>
+				<Property Name="Source[0].type" Type="Str">Container</Property>
+				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
+				<Property Name="Source[1].itemID" Type="Ref">/My Computer/HSE CML with PPL_Source/Modules/Modules/Settings Editor/Settings Editor.lvlib</Property>
+				<Property Name="Source[1].Library.allowMissingMembers" Type="Bool">true</Property>
+				<Property Name="Source[1].Library.atomicCopy" Type="Bool">true</Property>
+				<Property Name="Source[1].Library.LVLIBPtopLevel" Type="Bool">true</Property>
+				<Property Name="Source[1].preventRename" Type="Bool">true</Property>
+				<Property Name="Source[1].sourceInclusion" Type="Str">TopLevel</Property>
+				<Property Name="Source[1].type" Type="Str">Library</Property>
+				<Property Name="SourceCount" Type="Int">2</Property>
+				<Property Name="TgtF_companyName" Type="Str">Northvolt Battery Systems AB</Property>
+				<Property Name="TgtF_fileDescription" Type="Str">Settings Editor PPL</Property>
+				<Property Name="TgtF_internalName" Type="Str">Settings Editor PPL</Property>
+				<Property Name="TgtF_legalCopyright" Type="Str">Copyright © 2025 Northvolt Battery Systems AB</Property>
+				<Property Name="TgtF_productName" Type="Str">Settings Editor PPL</Property>
+				<Property Name="TgtF_targetfileGUID" Type="Str">{199CF209-AAB8-4520-9CB3-6E11B8394A6B}</Property>
+				<Property Name="TgtF_targetfileName" Type="Str">Settings Editor.lvlibp</Property>
+				<Property Name="TgtF_versionIndependent" Type="Bool">true</Property>
+			</Item>
+			<Item Name="Logger PPL" Type="Packed Library">
+				<Property Name="Bld_autoIncrement" Type="Bool">true</Property>
+				<Property Name="Bld_buildCacheID" Type="Str">{9FE83675-8820-432F-8D5D-C848604C55F4}</Property>
+				<Property Name="Bld_buildSpecName" Type="Str">Logger PPL</Property>
+				<Property Name="Bld_excludeDependentPPLs" Type="Bool">true</Property>
+				<Property Name="Bld_excludeLibraryItems" Type="Bool">true</Property>
+				<Property Name="Bld_excludePolymorphicVIs" Type="Bool">true</Property>
+				<Property Name="Bld_localDestDir" Type="Path">../builds/EXE/HSE CML with PPL_Exe/Modules</Property>
+				<Property Name="Bld_localDestDirType" Type="Str">relativeToCommon</Property>
+				<Property Name="Bld_modifyLibraryFile" Type="Bool">true</Property>
+				<Property Name="Bld_previewCacheID" Type="Str">{A1125484-52DB-4537-A20B-AE74D42E39BD}</Property>
+				<Property Name="Bld_version.major" Type="Int">1</Property>
+				<Property Name="Destination[0].destName" Type="Str">Logger.lvlibp</Property>
+				<Property Name="Destination[0].path" Type="Path">../builds/EXE/HSE CML with PPL_Exe/Modules/Logger.lvlibp</Property>
+				<Property Name="Destination[0].preserveHierarchy" Type="Bool">true</Property>
+				<Property Name="Destination[0].type" Type="Str">App</Property>
+				<Property Name="Destination[1].destName" Type="Str">Support Directory</Property>
+				<Property Name="Destination[1].path" Type="Path">../builds/EXE/HSE CML with PPL_Exe/Modules</Property>
+				<Property Name="DestinationCount" Type="Int">2</Property>
+				<Property Name="PackedLib_callersAdapt" Type="Bool">true</Property>
+				<Property Name="Source[0].itemID" Type="Str">{3E9D1580-A5B8-4B80-9194-496D22939FB5}</Property>
+				<Property Name="Source[0].type" Type="Str">Container</Property>
+				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
+				<Property Name="Source[1].itemID" Type="Ref">/My Computer/HSE CML with PPL_Source/Modules/Modules/Logger/Logger.lvlib</Property>
+				<Property Name="Source[1].Library.allowMissingMembers" Type="Bool">true</Property>
+				<Property Name="Source[1].Library.atomicCopy" Type="Bool">true</Property>
+				<Property Name="Source[1].Library.LVLIBPtopLevel" Type="Bool">true</Property>
+				<Property Name="Source[1].preventRename" Type="Bool">true</Property>
+				<Property Name="Source[1].sourceInclusion" Type="Str">TopLevel</Property>
+				<Property Name="Source[1].type" Type="Str">Library</Property>
+				<Property Name="SourceCount" Type="Int">2</Property>
+				<Property Name="TgtF_companyName" Type="Str">Northvolt Battery Systems AB</Property>
+				<Property Name="TgtF_fileDescription" Type="Str">Logger PPL</Property>
+				<Property Name="TgtF_internalName" Type="Str">Logger PPL</Property>
+				<Property Name="TgtF_legalCopyright" Type="Str">Copyright © 2025 Northvolt Battery Systems AB</Property>
+				<Property Name="TgtF_productName" Type="Str">Logger PPL</Property>
+				<Property Name="TgtF_targetfileGUID" Type="Str">{E18C02D2-CC5B-498B-8D88-17EBE0CEFC19}</Property>
+				<Property Name="TgtF_targetfileName" Type="Str">Logger.lvlibp</Property>
+				<Property Name="TgtF_versionIndependent" Type="Bool">true</Property>
+			</Item>
+			<Item Name="Acquisition PPL" Type="Packed Library">
+				<Property Name="Bld_autoIncrement" Type="Bool">true</Property>
+				<Property Name="Bld_buildCacheID" Type="Str">{583044A5-3613-4BA9-B4AC-4957B1B7CEEF}</Property>
+				<Property Name="Bld_buildSpecName" Type="Str">Acquisition PPL</Property>
+				<Property Name="Bld_excludeDependentPPLs" Type="Bool">true</Property>
+				<Property Name="Bld_excludeLibraryItems" Type="Bool">true</Property>
+				<Property Name="Bld_excludePolymorphicVIs" Type="Bool">true</Property>
+				<Property Name="Bld_localDestDir" Type="Path">../builds/EXE/HSE CML with PPL_Exe/Modules</Property>
+				<Property Name="Bld_localDestDirType" Type="Str">relativeToCommon</Property>
+				<Property Name="Bld_modifyLibraryFile" Type="Bool">true</Property>
+				<Property Name="Bld_previewCacheID" Type="Str">{121B9038-76E4-4917-8DB8-7410D16552CD}</Property>
+				<Property Name="Bld_version.major" Type="Int">1</Property>
+				<Property Name="Destination[0].destName" Type="Str">Acquisition.lvlibp</Property>
+				<Property Name="Destination[0].path" Type="Path">../builds/EXE/HSE CML with PPL_Exe/Modules/Acquisition.lvlibp</Property>
+				<Property Name="Destination[0].preserveHierarchy" Type="Bool">true</Property>
+				<Property Name="Destination[0].type" Type="Str">App</Property>
+				<Property Name="Destination[1].destName" Type="Str">Support Directory</Property>
+				<Property Name="Destination[1].path" Type="Path">../builds/EXE/HSE CML with PPL_Exe/Modules</Property>
+				<Property Name="DestinationCount" Type="Int">2</Property>
+				<Property Name="PackedLib_callersAdapt" Type="Bool">true</Property>
+				<Property Name="Source[0].itemID" Type="Str">{3E9D1580-A5B8-4B80-9194-496D22939FB5}</Property>
+				<Property Name="Source[0].type" Type="Str">Container</Property>
+				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
+				<Property Name="Source[1].itemID" Type="Ref">/My Computer/HSE CML with PPL_Source/Modules/Modules/Acquisition/Acquisition.lvlib</Property>
+				<Property Name="Source[1].Library.allowMissingMembers" Type="Bool">true</Property>
+				<Property Name="Source[1].Library.atomicCopy" Type="Bool">true</Property>
+				<Property Name="Source[1].Library.LVLIBPtopLevel" Type="Bool">true</Property>
+				<Property Name="Source[1].preventRename" Type="Bool">true</Property>
+				<Property Name="Source[1].sourceInclusion" Type="Str">TopLevel</Property>
+				<Property Name="Source[1].type" Type="Str">Library</Property>
+				<Property Name="SourceCount" Type="Int">2</Property>
+				<Property Name="TgtF_companyName" Type="Str">Northvolt Battery Systems AB</Property>
+				<Property Name="TgtF_fileDescription" Type="Str">Acquisition PPL</Property>
+				<Property Name="TgtF_internalName" Type="Str">Acquisition PPL</Property>
+				<Property Name="TgtF_legalCopyright" Type="Str">Copyright © 2025 Northvolt Battery Systems AB</Property>
+				<Property Name="TgtF_productName" Type="Str">Acquisition PPL</Property>
+				<Property Name="TgtF_targetfileGUID" Type="Str">{48321162-4FC8-4FE0-B795-3A37B7CC9332}</Property>
+				<Property Name="TgtF_targetfileName" Type="Str">Acquisition.lvlibp</Property>
+				<Property Name="TgtF_versionIndependent" Type="Bool">true</Property>
+			</Item>
+			<Item Name="CML UI PPL" Type="Packed Library">
+				<Property Name="Bld_autoIncrement" Type="Bool">true</Property>
+				<Property Name="Bld_buildCacheID" Type="Str">{CC35CA09-888F-4472-A0D0-50535E9E129B}</Property>
+				<Property Name="Bld_buildSpecName" Type="Str">CML UI PPL</Property>
+				<Property Name="Bld_excludeDependentPPLs" Type="Bool">true</Property>
+				<Property Name="Bld_excludeLibraryItems" Type="Bool">true</Property>
+				<Property Name="Bld_excludePolymorphicVIs" Type="Bool">true</Property>
+				<Property Name="Bld_localDestDir" Type="Path">../builds/EXE/HSE CML with PPL_Exe/Modules</Property>
+				<Property Name="Bld_localDestDirType" Type="Str">relativeToCommon</Property>
+				<Property Name="Bld_modifyLibraryFile" Type="Bool">true</Property>
+				<Property Name="Bld_previewCacheID" Type="Str">{B8894926-2290-41E3-B620-B1B0C44080D2}</Property>
+				<Property Name="Bld_version.major" Type="Int">1</Property>
+				<Property Name="Destination[0].destName" Type="Str">CML UI.lvlibp</Property>
+				<Property Name="Destination[0].path" Type="Path">../builds/EXE/HSE CML with PPL_Exe/Modules/CML UI.lvlibp</Property>
+				<Property Name="Destination[0].preserveHierarchy" Type="Bool">true</Property>
+				<Property Name="Destination[0].type" Type="Str">App</Property>
+				<Property Name="Destination[1].destName" Type="Str">Support Directory</Property>
+				<Property Name="Destination[1].path" Type="Path">../builds/EXE/HSE CML with PPL_Exe/Modules</Property>
+				<Property Name="DestinationCount" Type="Int">2</Property>
+				<Property Name="PackedLib_callersAdapt" Type="Bool">true</Property>
+				<Property Name="Source[0].itemID" Type="Str">{3E9D1580-A5B8-4B80-9194-496D22939FB5}</Property>
+				<Property Name="Source[0].type" Type="Str">Container</Property>
+				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
+				<Property Name="Source[1].itemID" Type="Ref">/My Computer/HSE CML with PPL_Source/Modules/Modules/CML UI/CML UI.lvlib</Property>
+				<Property Name="Source[1].Library.allowMissingMembers" Type="Bool">true</Property>
+				<Property Name="Source[1].Library.atomicCopy" Type="Bool">true</Property>
+				<Property Name="Source[1].Library.LVLIBPtopLevel" Type="Bool">true</Property>
+				<Property Name="Source[1].preventRename" Type="Bool">true</Property>
+				<Property Name="Source[1].sourceInclusion" Type="Str">TopLevel</Property>
+				<Property Name="Source[1].type" Type="Str">Library</Property>
+				<Property Name="SourceCount" Type="Int">2</Property>
+				<Property Name="TgtF_companyName" Type="Str">Northvolt Battery Systems AB</Property>
+				<Property Name="TgtF_fileDescription" Type="Str">CML UI PPL</Property>
+				<Property Name="TgtF_internalName" Type="Str">CML UI PPL</Property>
+				<Property Name="TgtF_legalCopyright" Type="Str">Copyright © 2025 Northvolt Battery Systems AB</Property>
+				<Property Name="TgtF_productName" Type="Str">CML UI PPL</Property>
+				<Property Name="TgtF_targetfileGUID" Type="Str">{7880D97C-A0FC-4F12-A30A-7A8B1C4F6B7E}</Property>
+				<Property Name="TgtF_targetfileName" Type="Str">CML UI.lvlibp</Property>
+				<Property Name="TgtF_versionIndependent" Type="Bool">true</Property>
+			</Item>
 			<Item Name="EXE" Type="EXE">
 				<Property Name="App_copyErrors" Type="Bool">true</Property>
 				<Property Name="App_INI_aliasGUID" Type="Str">{24357719-AA6B-452C-B0D4-3FAED5303BB9}</Property>
@@ -294,7 +456,7 @@
 				<Property Name="Destination[2].preserveHierarchy" Type="Bool">true</Property>
 				<Property Name="DestinationCount" Type="Int">3</Property>
 				<Property Name="Exe_iconItemID" Type="Ref">/My Computer/HSE CML with PPL_Config/Common/hampel-soft.ico</Property>
-				<Property Name="Source[0].itemID" Type="Str">{9212AEE2-884B-49A4-8E95-C560ED1F6BDD}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{445BC8BF-69F8-4C4C-8626-5065A8BC07D8}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/My Computer/HSE CML with PPL_Source/startup.vi</Property>
@@ -303,23 +465,17 @@
 				<Property Name="Source[2].Container.applyInclusion" Type="Bool">true</Property>
 				<Property Name="Source[2].Container.depDestIndex" Type="Int">0</Property>
 				<Property Name="Source[2].destinationIndex" Type="Int">0</Property>
-				<Property Name="Source[2].itemID" Type="Ref">/My Computer/HSE CML with PPL_Source/Modules</Property>
+				<Property Name="Source[2].itemID" Type="Ref">/My Computer/HSE CML with PPL_Source/Project</Property>
 				<Property Name="Source[2].sourceInclusion" Type="Str">Include</Property>
 				<Property Name="Source[2].type" Type="Str">Container</Property>
+				<Property Name="Source[3].Container.applyDestination" Type="Bool">true</Property>
 				<Property Name="Source[3].Container.applyInclusion" Type="Bool">true</Property>
 				<Property Name="Source[3].Container.depDestIndex" Type="Int">0</Property>
-				<Property Name="Source[3].destinationIndex" Type="Int">0</Property>
-				<Property Name="Source[3].itemID" Type="Ref">/My Computer/HSE CML with PPL_Source/Project</Property>
+				<Property Name="Source[3].destinationIndex" Type="Int">2</Property>
+				<Property Name="Source[3].itemID" Type="Ref">/My Computer/HSE CML with PPL_Config</Property>
 				<Property Name="Source[3].sourceInclusion" Type="Str">Include</Property>
 				<Property Name="Source[3].type" Type="Str">Container</Property>
-				<Property Name="Source[4].Container.applyDestination" Type="Bool">true</Property>
-				<Property Name="Source[4].Container.applyInclusion" Type="Bool">true</Property>
-				<Property Name="Source[4].Container.depDestIndex" Type="Int">0</Property>
-				<Property Name="Source[4].destinationIndex" Type="Int">2</Property>
-				<Property Name="Source[4].itemID" Type="Ref">/My Computer/HSE CML with PPL_Config</Property>
-				<Property Name="Source[4].sourceInclusion" Type="Str">Include</Property>
-				<Property Name="Source[4].type" Type="Str">Container</Property>
-				<Property Name="SourceCount" Type="Int">5</Property>
+				<Property Name="SourceCount" Type="Int">4</Property>
 				<Property Name="TgtF_companyName" Type="Str">HAMPEL SOFTWARE ENGINEERING</Property>
 				<Property Name="TgtF_fileDescription" Type="Str">EXE</Property>
 				<Property Name="TgtF_internalName" Type="Str">EXE</Property>
