@@ -1,0 +1,226 @@
+2025-11-19 21:37:31.433 - INFO     - Starting HSE CML with PPL v3.3.0 (Framework v1.6.0; HSE Libs v4.4.1) - startup.vi
+2025-11-19 21:37:31.977 - DEBUG    - Loading Event Manager... - startup.vi
+2025-11-19 21:37:32.036 - INFO     - Module Event Manager initialised - Event Manager.lvlib:Main.vi.ACBRProxyCaller.1E300134->Event Manager.lvlib:Main.vi
+2025-11-19 21:37:32.071 - DEBUG    - Loading UI Manager... - startup.vi
+2025-11-19 21:37:32.105 - INFO     - Module UI Manager initialised - UI Manager.lvlib:Main.vi.ACBRProxyCaller.1E500196->UI Manager.lvlib:Main.vi
+2025-11-19 21:37:32.144 - DEBUG    - Loading "Navigation"... - startup.vi
+2025-11-19 21:37:32.202 - INFO     - Module Status Bar started. - Status Bar.lvlib:Main.vi.ACBRProxyCaller.1EF002B7->Status Bar.lvlib:Main.vi
+2025-11-19 21:37:32.221 - DEBUG    - Loading "Status Bar"... - startup.vi
+2025-11-19 21:37:32.332 - DEBUG    - Setting Modules in UI Manager... - startup.vi
+2025-11-19 21:37:32.401 - DEBUG    - Setting Modules in Event Manager... - startup.vi
+2025-11-19 21:37:32.408 - DEBUG    - Loading Menu... - startup.vi
+2025-11-19 21:37:32.415 - DEBUG    - Configure statically loaded modules... - startup.vi
+2025-11-19 21:37:32.431 - INFO     - Module Event Manager configured. - Event Manager.lvlib:Main.vi.ACBRProxyCaller.1E300134->Event Manager.lvlib:Main.vi
+2025-11-19 21:37:32.475 - DEBUG    - Layout-VI: Tried loading <Not A Path>... loaded C:\Users\F3A_C\Documents\LabVIEW Data\HSE CML with PPL\HSE CML with PPL_Source\Project\PROJECT_Layout-VI.vi. - UI Manager.lvlib:Main.vi.ACBRProxyCaller.1E500196->UI Manager.lvlib:Main.vi->UI Manager.lvlib:Load Layout.vi->UI Manager.lvlib:Project - Load Layout-VI Reference.vi
+2025-11-19 21:37:32.667 - INFO     - Module UI Manager configured. - UI Manager.lvlib:Main.vi.ACBRProxyCaller.1E500196->UI Manager.lvlib:Main.vi
+2025-11-19 21:37:32.686 - DEBUG    - Configure module C:\Program Files\National Instruments\LabVIEW 2024\vi.lib\HSE\HSE Framework\Source\Navigation ... - startup.vi
+2025-11-19 21:37:32.703 - DEBUG    - Configure module C:\Program Files\National Instruments\LabVIEW 2024\vi.lib\HSE\HSE Framework\Source\Status Bar ... - startup.vi
+2025-11-19 21:37:32.710 - INFO     - Module Status Bar configured. - Status Bar.lvlib:Main.vi.ACBRProxyCaller.1EF002B7->Status Bar.lvlib:Main.vi
+2025-11-19 21:37:32.718 - DEBUG    - Module Navigation configured - Navigation.lvlib:Main.vi.ACBRProxyCaller.1EB00190->Navigation.lvlib:Main.vi
+2025-11-19 21:37:32.725 - ERROR    - Error during App initialization. - startup.vi
+    => Error 500007: Request UI Display Request not found - module does not comply with HSE Flavour. Tried to open C:\Users\F3A_C\Documents\LabVIEW Data\HSE CML with PPL\HSE CML with PPL_Source\Framework\CML UI\Request UI Display.vi
+    => Source call chain
+        > hse-dqmh-dynamicrequesters.lvlib:Request UI Display.vi
+        > startup.vi
+2025-11-19 21:37:43.826 - INFO     - Module Status Bar stopped. - Status Bar.lvlib:Main.vi.ACBRProxyCaller.1EF002B7->Status Bar.lvlib:Main.vi
+2025-11-19 21:37:43.830 - INFO     - Module UI Manager stopped - UI Manager.lvlib:Main.vi.ACBRProxyCaller.1E500196->UI Manager.lvlib:Main.vi
+2025-11-19 21:37:44.031 - INFO     - Module Event Manager stopped - Event Manager.lvlib:Main.vi.ACBRProxyCaller.1E300134->Event Manager.lvlib:Main.vi
+2025-11-19 21:37:44.043 - INFO     - Module Navigation stopped - Navigation.lvlib:Main.vi.ACBRProxyCaller.1EB00190->Navigation.lvlib:Main.vi
+2025-11-19 21:37:44.192 - INFO     - Application stopped. - startup.vi
+2025-11-19 21:38:29.277 - INFO     - Starting HSE CML with PPL v3.3.0 (Framework v1.6.0; HSE Libs v4.4.1) - startup.vi
+2025-11-19 21:38:50.823 - DEBUG    - Loading Event Manager... - startup.vi
+2025-11-19 21:38:51.519 - INFO     - Module Event Manager initialised - Event Manager.lvlib:Main.vi.ACBRProxyCaller.231002AF->Event Manager.lvlib:Main.vi
+2025-11-19 21:38:53.799 - INFO     - Module UI Manager initialised - UI Manager.lvlib:Main.vi.ACBRProxyCaller.233001D8->UI Manager.lvlib:Main.vi
+2025-11-19 21:38:54.113 - DEBUG    - Loading UI Manager... - startup.vi
+2025-11-19 21:39:03.035 - DEBUG    - Loading "Navigation"... - startup.vi
+2025-11-19 21:39:05.933 - INFO     - Module Status Bar started. - Status Bar.lvlib:Main.vi.ACBRProxyCaller.23D00195->Status Bar.lvlib:Main.vi
+2025-11-19 21:39:06.277 - DEBUG    - Loading "Status Bar"... - startup.vi
+2025-11-19 21:39:11.110 - DEBUG    - Setting Modules in UI Manager... - startup.vi
+2025-11-19 21:39:15.639 - DEBUG    - Setting Modules in Event Manager... - startup.vi
+2025-11-19 21:39:19.255 - DEBUG    - Loading Menu... - startup.vi
+2025-11-19 21:39:22.490 - DEBUG    - Layout-VI: Tried loading <Not A Path>... loaded C:\Users\F3A_C\Documents\LabVIEW Data\HSE CML with PPL\HSE CML with PPL_Source\Project\PROJECT_Layout-VI.vi. - UI Manager.lvlib:Main.vi.ACBRProxyCaller.233001D8->UI Manager.lvlib:Main.vi->UI Manager.lvlib:Load Layout.vi->UI Manager.lvlib:Project - Load Layout-VI Reference.vi
+2025-11-19 21:39:22.791 - INFO     - Module Event Manager configured. - Event Manager.lvlib:Main.vi.ACBRProxyCaller.231002AF->Event Manager.lvlib:Main.vi
+2025-11-19 21:39:22.889 - DEBUG    - Configure statically loaded modules... - startup.vi
+2025-11-19 21:39:25.650 - INFO     - Module UI Manager configured. - UI Manager.lvlib:Main.vi.ACBRProxyCaller.233001D8->UI Manager.lvlib:Main.vi
+2025-11-19 21:39:30.204 - DEBUG    - Configure module C:\Program Files\National Instruments\LabVIEW 2024\vi.lib\HSE\HSE Framework\Source\Navigation ... - startup.vi
+2025-11-19 21:39:30.505 - DEBUG    - Module Navigation configured - Navigation.lvlib:Main.vi.ACBRProxyCaller.23900134->Navigation.lvlib:Main.vi
+2025-11-19 21:39:31.149 - INFO     - Module Status Bar configured. - Status Bar.lvlib:Main.vi.ACBRProxyCaller.23D00195->Status Bar.lvlib:Main.vi
+2025-11-19 21:39:31.451 - DEBUG    - Configure module C:\Program Files\National Instruments\LabVIEW 2024\vi.lib\HSE\HSE Framework\Source\Status Bar ... - startup.vi
+2025-11-19 21:39:40.903 - ERROR    - Error during App initialization. - startup.vi
+    => Error 500007: Request UI Display Request not found - module does not comply with HSE Flavour. Tried to open C:\Users\F3A_C\Documents\LabVIEW Data\HSE CML with PPL\HSE CML with PPL_Source\Framework\CML UI\Request UI Display.vi
+    => Source call chain
+        > hse-dqmh-dynamicrequesters.lvlib:Request UI Display.vi
+        > startup.vi
+2025-11-19 21:40:04.690 - INFO     - Module UI Manager stopped - UI Manager.lvlib:Main.vi.ACBRProxyCaller.233001D8->UI Manager.lvlib:Main.vi
+2025-11-19 21:40:04.706 - INFO     - Module Status Bar stopped. - Status Bar.lvlib:Main.vi.ACBRProxyCaller.23D00195->Status Bar.lvlib:Main.vi
+2025-11-19 21:40:06.298 - INFO     - Module Navigation stopped - Navigation.lvlib:Main.vi.ACBRProxyCaller.23900134->Navigation.lvlib:Main.vi
+2025-11-19 21:40:06.362 - INFO     - Module Event Manager stopped - Event Manager.lvlib:Main.vi.ACBRProxyCaller.231002AF->Event Manager.lvlib:Main.vi
+2025-11-19 21:40:10.419 - INFO     - Application stopped. - startup.vi
+2025-11-19 21:40:52.853 - INFO     - Starting HSE CML with PPL v3.3.0 (Framework v1.6.0; HSE Libs v4.4.1) - startup.vi
+2025-11-19 21:40:53.379 - DEBUG    - Loading Event Manager... - startup.vi
+2025-11-19 21:40:53.411 - DEBUG    - Loading UI Manager... - startup.vi
+2025-11-19 21:40:53.414 - INFO     - Module UI Manager initialised - UI Manager.lvlib:Main.vi.ACBRProxyCaller.27A002AF->UI Manager.lvlib:Main.vi
+2025-11-19 21:40:53.434 - INFO     - Module Event Manager initialised - Event Manager.lvlib:Main.vi.ACBRProxyCaller.279002C1->Event Manager.lvlib:Main.vi
+2025-11-19 21:40:53.438 - DEBUG    - Loading "Navigation"... - startup.vi
+2025-11-19 21:40:53.465 - INFO     - Module Status Bar started. - Status Bar.lvlib:Main.vi.ACBRProxyCaller.281001D8->Status Bar.lvlib:Main.vi
+2025-11-19 21:40:53.518 - DEBUG    - Loading "Status Bar"... - startup.vi
+2025-11-19 21:40:53.520 - DEBUG    - Loading "CML UI"... - startup.vi
+    => Error 500007: Load Module Request not found - module does not comply with HSE Flavour. Tried to open C:\Program Files\National Instruments\LabVIEW 2024\vi.lib\HSE\HSE Framework\Source\CML UI\Load Module.vi
+    => Source call chain
+        > hse-dqmh-dynamicrequesters.lvlib:Load Module.vi
+        > startup.vi
+2025-11-19 21:40:53.524 - ERROR    - Error during App initialization. - startup.vi
+    => Error 500007: Load Module Request not found - module does not comply with HSE Flavour. Tried to open C:\Program Files\National Instruments\LabVIEW 2024\vi.lib\HSE\HSE Framework\Source\CML UI\Load Module.vi
+    => Source call chain
+        > hse-dqmh-dynamicrequesters.lvlib:Load Module.vi
+        > startup.vi
+2025-11-19 21:40:57.658 - INFO     - Module UI Manager stopped - UI Manager.lvlib:Main.vi.ACBRProxyCaller.27A002AF->UI Manager.lvlib:Main.vi
+2025-11-19 21:40:57.713 - INFO     - Module Status Bar stopped. - Status Bar.lvlib:Main.vi.ACBRProxyCaller.281001D8->Status Bar.lvlib:Main.vi
+2025-11-19 21:40:57.716 - INFO     - Module Event Manager stopped - Event Manager.lvlib:Main.vi.ACBRProxyCaller.279002C1->Event Manager.lvlib:Main.vi
+2025-11-19 21:40:57.769 - INFO     - Module Navigation stopped - Navigation.lvlib:Main.vi.ACBRProxyCaller.27E00196->Navigation.lvlib:Main.vi
+2025-11-19 21:40:57.807 - INFO     - Application stopped. - startup.vi
+2025-11-19 21:41:39.066 - INFO     - Starting HSE CML with PPL v3.3.0 (Framework v1.6.0; HSE Libs v4.4.1) - startup.vi
+2025-11-19 21:41:39.596 - DEBUG    - Loading Event Manager... - startup.vi
+2025-11-19 21:41:39.622 - DEBUG    - Loading UI Manager... - startup.vi
+2025-11-19 21:41:39.627 - INFO     - Module UI Manager initialised - UI Manager.lvlib:Main.vi.ACBRProxyCaller.84900133->UI Manager.lvlib:Main.vi
+2025-11-19 21:41:39.655 - DEBUG    - Loading "Navigation"... - startup.vi
+2025-11-19 21:41:39.672 - INFO     - Module Event Manager initialised - Event Manager.lvlib:Main.vi.ACBRProxyCaller.84700098->Event Manager.lvlib:Main.vi
+2025-11-19 21:41:39.682 - INFO     - Module Status Bar started. - Status Bar.lvlib:Main.vi.ACBRProxyCaller.853000A0->Status Bar.lvlib:Main.vi
+2025-11-19 21:41:39.715 - DEBUG    - Loading "Status Bar"... - startup.vi
+2025-11-19 21:41:42.186 - INFO     - Module Settings Editor started. - Settings Editor.lvlib:Main.vi.ACBRProxyCaller.85E001D5->Settings Editor.lvlib:Main.vi
+2025-11-19 21:41:42.213 - INFO     - Module CML UI started. - CML UI.lvlib:Main.vi.ACBRProxyCaller.857000A4->CML UI.lvlib:Main.vi
+2025-11-19 21:41:42.240 - INFO     - Module Logger started. - Logger.lvlib:Main.vi.ACBRProxyCaller.860000A2->Logger.lvlib:Main.vi
+2025-11-19 21:41:42.241 - INFO     - Module Acquisition started. - Acquisition.lvlib:Main.vi.ACBRProxyCaller.862001D6->Acquisition.lvlib:Main.vi
+2025-11-19 21:41:42.245 - DEBUG    - Loading "CML UI"... - startup.vi
+2025-11-19 21:41:42.352 - DEBUG    - Setting Modules in UI Manager... - startup.vi
+2025-11-19 21:41:42.421 - DEBUG    - Setting Modules in Event Manager... - startup.vi
+2025-11-19 21:41:42.423 - DEBUG    - Loading Menu... - startup.vi
+2025-11-19 21:41:42.426 - DEBUG    - Configure statically loaded modules... - startup.vi
+2025-11-19 21:41:42.432 - INFO     - Module Event Manager configured. - Event Manager.lvlib:Main.vi.ACBRProxyCaller.84700098->Event Manager.lvlib:Main.vi
+2025-11-19 21:41:42.440 - DEBUG    - Layout-VI: Tried loading <Not A Path>... loaded C:\Users\F3A_C\Documents\LabVIEW Data\HSE CML with PPL\HSE CML with PPL_Source\Project\PROJECT_Layout-VI.vi. - UI Manager.lvlib:Main.vi.ACBRProxyCaller.84900133->UI Manager.lvlib:Main.vi->UI Manager.lvlib:Load Layout.vi->UI Manager.lvlib:Project - Load Layout-VI Reference.vi
+2025-11-19 21:41:42.633 - INFO     - Module UI Manager configured. - UI Manager.lvlib:Main.vi.ACBRProxyCaller.84900133->UI Manager.lvlib:Main.vi
+2025-11-19 21:41:42.641 - DEBUG    - Configure module C:\Program Files\National Instruments\LabVIEW 2024\vi.lib\HSE\HSE Framework\Source\Navigation ... - startup.vi
+2025-11-19 21:41:42.646 - INFO     - Module Status Bar configured. - Status Bar.lvlib:Main.vi.ACBRProxyCaller.853000A0->Status Bar.lvlib:Main.vi
+2025-11-19 21:41:42.649 - DEBUG    - Configure module C:\Program Files\National Instruments\LabVIEW 2024\vi.lib\HSE\HSE Framework\Source\Status Bar ... - startup.vi
+2025-11-19 21:41:42.704 - DEBUG    - Configure module C:\Users\F3A_C\Documents\LabVIEW Data\HSE CML with PPL\HSE CML with PPL_Source\Modules\CML UI ... - startup.vi
+2025-11-19 21:41:42.708 - INFO     - Module CML UI configured. - CML UI.lvlib:Main.vi.ACBRProxyCaller.857000A4->CML UI.lvlib:Main.vi
+2025-11-19 21:41:42.710 - ERROR    - Error during App initialization. - startup.vi
+    => Error 500007: Request UI Display Request not found - module does not comply with HSE Flavour. Tried to open C:\Users\F3A_C\Documents\LabVIEW Data\HSE CML with PPL\HSE CML with PPL_Source\Framework\CML UI\Request UI Display.vi
+    => Source call chain
+        > hse-dqmh-dynamicrequesters.lvlib:Request UI Display.vi
+        > startup.vi
+2025-11-19 21:41:42.841 - DEBUG    - Module Navigation configured - Navigation.lvlib:Main.vi.ACBRProxyCaller.84F00099->Navigation.lvlib:Main.vi
+2025-11-19 21:41:46.734 - INFO     - Module UI Manager stopped - UI Manager.lvlib:Main.vi.ACBRProxyCaller.84900133->UI Manager.lvlib:Main.vi
+2025-11-19 21:41:46.738 - INFO     - Module Logger stopped. - Logger.lvlib:Main.vi.ACBRProxyCaller.860000A2->Logger.lvlib:Main.vi
+2025-11-19 21:41:46.739 - INFO     - Module Acquisition stopped. - Acquisition.lvlib:Main.vi.ACBRProxyCaller.862001D6->Acquisition.lvlib:Main.vi
+2025-11-19 21:41:46.911 - INFO     - Module Settings Editor stopped. - Settings Editor.lvlib:Main.vi.ACBRProxyCaller.85E001D5->Settings Editor.lvlib:Main.vi
+2025-11-19 21:41:46.913 - INFO     - Module Event Manager stopped - Event Manager.lvlib:Main.vi.ACBRProxyCaller.84700098->Event Manager.lvlib:Main.vi
+2025-11-19 21:41:46.995 - INFO     - Module CML UI stopped. - CML UI.lvlib:Main.vi.ACBRProxyCaller.857000A4->CML UI.lvlib:Main.vi
+2025-11-19 21:41:47.088 - INFO     - Module Status Bar stopped. - Status Bar.lvlib:Main.vi.ACBRProxyCaller.853000A0->Status Bar.lvlib:Main.vi
+2025-11-19 21:41:47.139 - INFO     - Module Navigation stopped - Navigation.lvlib:Main.vi.ACBRProxyCaller.84F00099->Navigation.lvlib:Main.vi
+2025-11-19 21:41:47.207 - INFO     - Application stopped. - startup.vi
+2025-11-19 21:41:56.825 - INFO     - Starting HSE CML with PPL v3.3.0 (Framework v1.6.0; HSE Libs v4.4.1) - startup.vi
+2025-11-19 21:41:57.353 - DEBUG    - Loading Event Manager... - startup.vi
+2025-11-19 21:41:57.381 - DEBUG    - Loading UI Manager... - startup.vi
+2025-11-19 21:41:57.389 - INFO     - Module UI Manager initialised - UI Manager.lvlib:Main.vi.ACBRProxyCaller.8A0001D9->UI Manager.lvlib:Main.vi
+2025-11-19 21:41:57.417 - DEBUG    - Loading "Navigation"... - startup.vi
+2025-11-19 21:41:57.418 - INFO     - Module Event Manager initialised - Event Manager.lvlib:Main.vi.ACBRProxyCaller.89E002BB->Event Manager.lvlib:Main.vi
+2025-11-19 21:41:57.442 - INFO     - Module Status Bar started. - Status Bar.lvlib:Main.vi.ACBRProxyCaller.8AA000A4->Status Bar.lvlib:Main.vi
+2025-11-19 21:41:57.466 - DEBUG    - Loading "Status Bar"... - startup.vi
+2025-11-19 21:41:57.609 - INFO     - Module Settings Editor started. - Settings Editor.lvlib:Main.vi.ACBRProxyCaller.8B2000A2->Settings Editor.lvlib:Main.vi
+2025-11-19 21:41:57.623 - INFO     - Module Acquisition started. - Acquisition.lvlib:Main.vi.ACBRProxyCaller.8B300133->Acquisition.lvlib:Main.vi
+2025-11-19 21:41:57.626 - INFO     - Module Logger started. - Logger.lvlib:Main.vi.ACBRProxyCaller.8B4001D2->Logger.lvlib:Main.vi
+2025-11-19 21:41:57.630 - INFO     - Module CML UI started. - CML UI.lvlib:Main.vi.ACBRProxyCaller.8AE0011A->CML UI.lvlib:Main.vi
+2025-11-19 21:41:57.659 - DEBUG    - Loading "CML UI"... - startup.vi
+2025-11-19 21:41:57.724 - DEBUG    - Setting Modules in UI Manager... - startup.vi
+2025-11-19 21:41:57.778 - DEBUG    - Setting Modules in Event Manager... - startup.vi
+2025-11-19 21:41:57.779 - DEBUG    - Loading Menu... - startup.vi
+2025-11-19 21:41:57.783 - DEBUG    - Configure statically loaded modules... - startup.vi
+2025-11-19 21:41:57.791 - INFO     - Module Event Manager configured. - Event Manager.lvlib:Main.vi.ACBRProxyCaller.89E002BB->Event Manager.lvlib:Main.vi
+2025-11-19 21:41:57.797 - DEBUG    - Layout-VI: Tried loading <Not A Path>... loaded C:\Users\F3A_C\Documents\LabVIEW Data\HSE CML with PPL\HSE CML with PPL_Source\Project\PROJECT_Layout-VI.vi. - UI Manager.lvlib:Main.vi.ACBRProxyCaller.8A0001D9->UI Manager.lvlib:Main.vi->UI Manager.lvlib:Load Layout.vi->UI Manager.lvlib:Project - Load Layout-VI Reference.vi
+2025-11-19 21:41:57.987 - INFO     - Module UI Manager configured. - UI Manager.lvlib:Main.vi.ACBRProxyCaller.8A0001D9->UI Manager.lvlib:Main.vi
+2025-11-19 21:41:57.994 - DEBUG    - Configure module C:\Program Files\National Instruments\LabVIEW 2024\vi.lib\HSE\HSE Framework\Source\Navigation ... - startup.vi
+2025-11-19 21:41:57.999 - DEBUG    - Configure module C:\Program Files\National Instruments\LabVIEW 2024\vi.lib\HSE\HSE Framework\Source\Status Bar ... - startup.vi
+2025-11-19 21:41:58.002 - INFO     - Module Status Bar configured. - Status Bar.lvlib:Main.vi.ACBRProxyCaller.8AA000A4->Status Bar.lvlib:Main.vi
+2025-11-19 21:41:58.005 - INFO     - Module CML UI configured. - CML UI.lvlib:Main.vi.ACBRProxyCaller.8AE0011A->CML UI.lvlib:Main.vi
+2025-11-19 21:41:58.008 - DEBUG    - Configure module C:\Users\F3A_C\Documents\LabVIEW Data\HSE CML with PPL\HSE CML with PPL_Source\Modules\CML UI ... - startup.vi
+2025-11-19 21:41:58.268 - DEBUG    - Module Navigation configured - Navigation.lvlib:Main.vi.ACBRProxyCaller.8A60009E->Navigation.lvlib:Main.vi
+2025-11-19 21:42:16.751 - INFO     - Module Logger stopped. - Logger.lvlib:Main.vi.ACBRProxyCaller.8B4001D2->Logger.lvlib:Main.vi
+2025-11-19 21:42:16.754 - INFO     - Module Acquisition stopped. - Acquisition.lvlib:Main.vi.ACBRProxyCaller.8B300133->Acquisition.lvlib:Main.vi
+2025-11-19 21:42:16.756 - INFO     - Module UI Manager stopped - UI Manager.lvlib:Main.vi.ACBRProxyCaller.8A0001D9->UI Manager.lvlib:Main.vi
+2025-11-19 21:42:16.930 - INFO     - Module Settings Editor stopped. - Settings Editor.lvlib:Main.vi.ACBRProxyCaller.8B2000A2->Settings Editor.lvlib:Main.vi
+2025-11-19 21:42:16.932 - INFO     - Module Event Manager stopped - Event Manager.lvlib:Main.vi.ACBRProxyCaller.89E002BB->Event Manager.lvlib:Main.vi
+2025-11-19 21:42:17.018 - INFO     - Module CML UI stopped. - CML UI.lvlib:Main.vi.ACBRProxyCaller.8AE0011A->CML UI.lvlib:Main.vi
+2025-11-19 21:42:17.102 - INFO     - Module Status Bar stopped. - Status Bar.lvlib:Main.vi.ACBRProxyCaller.8AA000A4->Status Bar.lvlib:Main.vi
+2025-11-19 21:42:17.159 - INFO     - Module Navigation stopped - Navigation.lvlib:Main.vi.ACBRProxyCaller.8A60009E->Navigation.lvlib:Main.vi
+2025-11-19 21:42:17.229 - INFO     - Application stopped. - startup.vi
+2025-11-19 21:43:39.728 - INFO     - Starting HSE CML with PPL v3.3.0 (Framework v1.6.0; HSE Libs v4.4.1) - startup.vi
+2025-11-19 21:43:40.256 - DEBUG    - Loading Event Manager... - startup.vi
+2025-11-19 21:43:40.280 - DEBUG    - Loading UI Manager... - startup.vi
+2025-11-19 21:43:40.287 - INFO     - Module UI Manager initialised - UI Manager.lvlib:Main.vi.ACBRProxyCaller.9080009E->UI Manager.lvlib:Main.vi
+2025-11-19 21:43:40.314 - DEBUG    - Loading "Navigation"... - startup.vi
+2025-11-19 21:43:40.329 - INFO     - Module Event Manager initialised - Event Manager.lvlib:Main.vi.ACBRProxyCaller.906001CF->Event Manager.lvlib:Main.vi
+2025-11-19 21:43:40.341 - INFO     - Module Status Bar started. - Status Bar.lvlib:Main.vi.ACBRProxyCaller.912002BB->Status Bar.lvlib:Main.vi
+2025-11-19 21:43:40.358 - DEBUG    - Loading "Status Bar"... - startup.vi
+2025-11-19 21:43:40.501 - INFO     - Module Settings Editor started. - Settings Editor.lvlib:Main.vi.ACBRProxyCaller.91A001D1->Settings Editor.lvlib:Main.vi
+2025-11-19 21:43:40.519 - INFO     - Module Acquisition started. - Acquisition.lvlib:Main.vi.ACBRProxyCaller.91B001F7->Acquisition.lvlib:Main.vi
+2025-11-19 21:43:40.521 - INFO     - Module Logger started. - Logger.lvlib:Main.vi.ACBRProxyCaller.91C00124->Logger.lvlib:Main.vi
+2025-11-19 21:43:40.525 - INFO     - Module CML UI started. - CML UI.lvlib:Main.vi.ACBRProxyCaller.9160009B->CML UI.lvlib:Main.vi
+2025-11-19 21:43:40.556 - DEBUG    - Loading "CML UI"... - startup.vi
+2025-11-19 21:43:40.613 - DEBUG    - Setting Modules in UI Manager... - startup.vi
+2025-11-19 21:43:40.668 - DEBUG    - Setting Modules in Event Manager... - startup.vi
+2025-11-19 21:43:40.671 - DEBUG    - Loading Menu... - startup.vi
+2025-11-19 21:43:40.672 - DEBUG    - Configure statically loaded modules... - startup.vi
+2025-11-19 21:43:40.689 - INFO     - Module Event Manager configured. - Event Manager.lvlib:Main.vi.ACBRProxyCaller.906001CF->Event Manager.lvlib:Main.vi
+2025-11-19 21:43:40.717 - DEBUG    - Layout-VI: Tried loading <Not A Path>... loaded C:\Users\F3A_C\Documents\LabVIEW Data\HSE CML with PPL\HSE CML with PPL_Source\Project\PROJECT_Layout-VI.vi. - UI Manager.lvlib:Main.vi.ACBRProxyCaller.9080009E->UI Manager.lvlib:Main.vi->UI Manager.lvlib:Load Layout.vi->UI Manager.lvlib:Project - Load Layout-VI Reference.vi
+2025-11-19 21:43:40.877 - INFO     - Module UI Manager configured. - UI Manager.lvlib:Main.vi.ACBRProxyCaller.9080009E->UI Manager.lvlib:Main.vi
+2025-11-19 21:43:40.882 - DEBUG    - Configure module C:\Program Files\National Instruments\LabVIEW 2024\vi.lib\HSE\HSE Framework\Source\Navigation ... - startup.vi
+2025-11-19 21:43:40.888 - INFO     - Module Status Bar configured. - Status Bar.lvlib:Main.vi.ACBRProxyCaller.912002BB->Status Bar.lvlib:Main.vi
+2025-11-19 21:43:40.890 - DEBUG    - Configure module C:\Program Files\National Instruments\LabVIEW 2024\vi.lib\HSE\HSE Framework\Source\Status Bar ... - startup.vi
+2025-11-19 21:43:40.896 - INFO     - Module CML UI configured. - CML UI.lvlib:Main.vi.ACBRProxyCaller.9160009B->CML UI.lvlib:Main.vi
+2025-11-19 21:43:40.898 - DEBUG    - Configure module C:\Users\F3A_C\Documents\LabVIEW Data\HSE CML with PPL\HSE CML with PPL_Source\Modules\CML UI ... - startup.vi
+2025-11-19 21:43:40.901 - DEBUG    - Module Navigation configured - Navigation.lvlib:Main.vi.ACBRProxyCaller.90E00098->Navigation.lvlib:Main.vi
+2025-11-19 21:43:47.901 - INFO     - Module Logger stopped. - Logger.lvlib:Main.vi.ACBRProxyCaller.91C00124->Logger.lvlib:Main.vi
+2025-11-19 21:43:47.903 - INFO     - Module Acquisition stopped. - Acquisition.lvlib:Main.vi.ACBRProxyCaller.91B001F7->Acquisition.lvlib:Main.vi
+2025-11-19 21:43:47.906 - INFO     - Module UI Manager stopped - UI Manager.lvlib:Main.vi.ACBRProxyCaller.9080009E->UI Manager.lvlib:Main.vi
+2025-11-19 21:43:48.109 - INFO     - Module Settings Editor stopped. - Settings Editor.lvlib:Main.vi.ACBRProxyCaller.91A001D1->Settings Editor.lvlib:Main.vi
+2025-11-19 21:43:48.112 - INFO     - Module Event Manager stopped - Event Manager.lvlib:Main.vi.ACBRProxyCaller.906001CF->Event Manager.lvlib:Main.vi
+2025-11-19 21:43:48.195 - INFO     - Module CML UI stopped. - CML UI.lvlib:Main.vi.ACBRProxyCaller.9160009B->CML UI.lvlib:Main.vi
+2025-11-19 21:43:48.284 - INFO     - Module Status Bar stopped. - Status Bar.lvlib:Main.vi.ACBRProxyCaller.912002BB->Status Bar.lvlib:Main.vi
+2025-11-19 21:43:48.340 - INFO     - Module Navigation stopped - Navigation.lvlib:Main.vi.ACBRProxyCaller.90E00098->Navigation.lvlib:Main.vi
+2025-11-19 21:43:48.404 - INFO     - Application stopped. - startup.vi
+2025-11-19 21:44:53.396 - INFO     - Starting HSE CML with PPL v3.3.0 (Framework v1.6.0; HSE Libs v4.4.1) - startup.vi
+2025-11-19 21:44:53.925 - DEBUG    - Loading Event Manager... - startup.vi
+2025-11-19 21:44:53.952 - DEBUG    - Loading UI Manager... - startup.vi
+2025-11-19 21:44:53.958 - INFO     - Module UI Manager initialised - UI Manager.lvlib:Main.vi.ACBRProxyCaller.95A00170->UI Manager.lvlib:Main.vi
+2025-11-19 21:44:53.985 - DEBUG    - Loading "Navigation"... - startup.vi
+2025-11-19 21:44:53.988 - INFO     - Module Event Manager initialised - Event Manager.lvlib:Main.vi.ACBRProxyCaller.958001CA->Event Manager.lvlib:Main.vi
+2025-11-19 21:44:54.016 - INFO     - Module Status Bar started. - Status Bar.lvlib:Main.vi.ACBRProxyCaller.96400138->Status Bar.lvlib:Main.vi
+2025-11-19 21:44:54.046 - DEBUG    - Loading "Status Bar"... - startup.vi
+2025-11-19 21:44:54.220 - INFO     - Module Settings Editor started. - Settings Editor.lvlib:Main.vi.ACBRProxyCaller.96C001BD->Settings Editor.lvlib:Main.vi
+2025-11-19 21:44:54.241 - INFO     - Module Acquisition started. - Acquisition.lvlib:Main.vi.ACBRProxyCaller.96D001F7->Acquisition.lvlib:Main.vi
+2025-11-19 21:44:54.245 - INFO     - Module Logger started. - Logger.lvlib:Main.vi.ACBRProxyCaller.96E00124->Logger.lvlib:Main.vi
+2025-11-19 21:44:54.246 - INFO     - Module CML UI started. - CML UI.lvlib:Main.vi.ACBRProxyCaller.968001D1->CML UI.lvlib:Main.vi
+2025-11-19 21:44:54.278 - DEBUG    - Loading "CML UI"... - startup.vi
+2025-11-19 21:44:54.331 - DEBUG    - Setting Modules in UI Manager... - startup.vi
+2025-11-19 21:44:54.383 - DEBUG    - Setting Modules in Event Manager... - startup.vi
+2025-11-19 21:44:54.384 - DEBUG    - Loading Menu... - startup.vi
+2025-11-19 21:44:54.388 - DEBUG    - Configure statically loaded modules... - startup.vi
+2025-11-19 21:44:54.393 - INFO     - Module Event Manager configured. - Event Manager.lvlib:Main.vi.ACBRProxyCaller.958001CA->Event Manager.lvlib:Main.vi
+2025-11-19 21:44:54.401 - DEBUG    - Layout-VI: Tried loading <Not A Path>... loaded C:\Users\F3A_C\Documents\LabVIEW Data\HSE CML with PPL\HSE CML with PPL_Source\Project\PROJECT_Layout-VI.vi. - UI Manager.lvlib:Main.vi.ACBRProxyCaller.95A00170->UI Manager.lvlib:Main.vi->UI Manager.lvlib:Load Layout.vi->UI Manager.lvlib:Project - Load Layout-VI Reference.vi
+2025-11-19 21:44:54.569 - INFO     - Module UI Manager configured. - UI Manager.lvlib:Main.vi.ACBRProxyCaller.95A00170->UI Manager.lvlib:Main.vi
+2025-11-19 21:44:54.577 - DEBUG    - Configure module C:\Program Files\National Instruments\LabVIEW 2024\vi.lib\HSE\HSE Framework\Source\Navigation ... - startup.vi
+2025-11-19 21:44:54.581 - INFO     - Module Status Bar configured. - Status Bar.lvlib:Main.vi.ACBRProxyCaller.96400138->Status Bar.lvlib:Main.vi
+2025-11-19 21:44:54.585 - DEBUG    - Configure module C:\Program Files\National Instruments\LabVIEW 2024\vi.lib\HSE\HSE Framework\Source\Status Bar ... - startup.vi
+2025-11-19 21:44:54.589 - INFO     - Module CML UI configured. - CML UI.lvlib:Main.vi.ACBRProxyCaller.968001D1->CML UI.lvlib:Main.vi
+2025-11-19 21:44:54.592 - DEBUG    - Configure module C:\Users\F3A_C\Documents\LabVIEW Data\HSE CML with PPL\HSE CML with PPL_Source\Modules\CML UI ... - startup.vi
+2025-11-19 21:44:54.750 - DEBUG    - Module Navigation configured - Navigation.lvlib:Main.vi.ACBRProxyCaller.960002BB->Navigation.lvlib:Main.vi
+2025-11-19 21:45:04.467 - INFO     - Module Acquisition stopped. - Acquisition.lvlib:Main.vi.ACBRProxyCaller.96D001F7->Acquisition.lvlib:Main.vi
+2025-11-19 21:45:04.470 - INFO     - Module Logger stopped. - Logger.lvlib:Main.vi.ACBRProxyCaller.96E00124->Logger.lvlib:Main.vi
+2025-11-19 21:45:04.473 - INFO     - Module UI Manager stopped - UI Manager.lvlib:Main.vi.ACBRProxyCaller.95A00170->UI Manager.lvlib:Main.vi
+2025-11-19 21:45:04.647 - INFO     - Module Settings Editor stopped. - Settings Editor.lvlib:Main.vi.ACBRProxyCaller.96C001BD->Settings Editor.lvlib:Main.vi
+2025-11-19 21:45:04.651 - INFO     - Module Event Manager stopped - Event Manager.lvlib:Main.vi.ACBRProxyCaller.958001CA->Event Manager.lvlib:Main.vi
+2025-11-19 21:45:04.744 - INFO     - Module CML UI stopped. - CML UI.lvlib:Main.vi.ACBRProxyCaller.968001D1->CML UI.lvlib:Main.vi
+2025-11-19 21:45:04.835 - INFO     - Module Status Bar stopped. - Status Bar.lvlib:Main.vi.ACBRProxyCaller.96400138->Status Bar.lvlib:Main.vi
+2025-11-19 21:45:04.895 - INFO     - Module Navigation stopped - Navigation.lvlib:Main.vi.ACBRProxyCaller.960002BB->Navigation.lvlib:Main.vi
+2025-11-19 21:45:04.959 - INFO     - Application stopped. - startup.vi

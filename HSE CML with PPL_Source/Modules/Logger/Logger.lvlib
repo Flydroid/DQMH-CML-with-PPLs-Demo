@@ -1,7 +1,6 @@
 ﻿<?xml version='1.0' encoding='UTF-8'?>
-<Library LVVersion="24008000">
-	<Property Name="NI.Lib.Icon" Type="Bin">*!#!!!!!!!)!"1!&amp;!!!-!%!!!@````]!!!!"!!%!!!*2!!!*Q(C=\&gt;7^&lt;2N"%)&lt;BDY9#B79"!A3GT$QF_!JAQB;G!1&gt;-(4*E/K%$*Q2=!2.H6D#!W!"&lt;9!PH&gt;`='N'1*6G)&lt;BK%^,8__`:F(&gt;[?4V.OV&gt;+8RR&lt;:=DERO&lt;__?ND[_L'F4-M847)V0\=@YW(\'S`LRZ`5V8OP(LBW@7@`M?+P^K0\D]3@_8T?^NN@W@\?0,T]$`P4@Q5TN1520?N#&gt;&lt;GJFRS20]C20]C20]C!0]C!0]C!0=C&gt;X=C&gt;X=C&gt;X=C-X=C-X=C-X]H[1CVTE)I?5&amp;%]+*:MG'S34I3BZ34S**`%E(LYK]33?R*.Y%A^4F(A34_**0)G(:5I]C3@R**\%QV:&gt;EPUARZ.YW&amp;["*`!%HM!4?#CJQ"-!AG,"RM%G-"1-"B]#4_!*0(R5Y!E]A3@Q""['&amp;8A#4_!*0)'(*@WM2.?UARQ0W]DR/"\(YXA=$VP,]4A?R_.Y(!`FZ(A=DY.Q#DK&lt;1Z#TS*HA@(%]DI=X/2\(YXA=D_.BK&amp;]B\W?G;&gt;J"DM@Q'"\$9XA-$VP)]"A?QW.Y$!`&lt;SP!9(M.D?!Q0J72Y$)`B-3"'5=L,W-R9;%QS!M0$4\^&lt;L&amp;_F[",LBV1XL_KG6.VMKJN)&gt;8/I,LLK9KIOEOLEKU[K[G3J4I,KFV/B62B6%&gt;8C.F&amp;H8E`U!XV0X^)X^$6^I#`I]\&lt;U.U]]H]][H5Y[(!\;\`@;&lt;L@;&lt;$:;L^=;BE',R5,T_@TS',DFO$Q1JO@3X5[T&lt;\PX.V`@$J`O&gt;]/8YWLY@&amp;R^O$GO.0M,`Z``A7?DXOBB$=\2&gt;USN9_-!!!!!</Property>
-	<Property Name="NI.Lib.SourceVersion" Type="Int">604012544</Property>
+<Library LVVersion="20008000">
+	<Property Name="NI.Lib.Icon" Type="Bin">)!#!!!!!!!)!"1!&amp;!!!-!%!!!@````]!!!!"!!%!!!*2!!!*Q(C=\&gt;7^&lt;2N"%)&lt;BDY9#B79"!A3GT$QF_!JAQB;G!1&gt;-(4*E/K%$*Q2=!2.H6D#!W!"&lt;9!PH&gt;`='N'1*6G)&lt;BK%^,8__`:F(&gt;[?4V.OV&gt;+8RR&lt;:=DERO&lt;__?ND[_L'F4-M847)V0\=@YW(\'S`LRZ`5V8OP(LBW@7@`M?+P^K0\D]3@_8T?^NN@W@\?0,T]$`P4@Q5TN1520?N#&gt;&lt;GJFRS20]C20]C20]C!0]C!0]C!0=C&gt;X=C&gt;X=C&gt;X=C-X=C-X=C-X]H[1CVTE)I?5&amp;%]+*:MG'S34I3BZ34S**`%E(LYK]33?R*.Y%A^4F(A34_**0)G(:5I]C3@R**\%QV:&gt;EPUARZ.YW&amp;["*`!%HM!4?#CJQ"-!AG,"RM%G-"1-"B]#4_!*0(R5Y!E]A3@Q""['&amp;8A#4_!*0)'(*@WM2.?UARQ0W]DR/"\(YXA=$VP,]4A?R_.Y(!`FZ(A=DY.Q#DK&lt;1Z#TS*HA@(%]DI=X/2\(YXA=D_.BK&amp;]B\W?G;&gt;J"DM@Q'"\$9XA-$VP)]"A?QW.Y$!`&lt;SP!9(M.D?!Q0J72Y$)`B-3"'5=L,W-R9;%QS!M0$4\^&lt;L&amp;_F[",LBV1XL_KG6.VMKJN)&gt;8/I,LLK9KIOEOLEKU[K[G3J4I,KFV/B62B6%&gt;8C.F&amp;H8E`U!XV0X^)X^$6^I#`I]\&lt;U.U]]H]][H5Y[(!\;\`@;&lt;L@;&lt;$:;L^=;BE',R5,T_@TS',DFO$Q1JO@3X5[T&lt;\PX.V`@$J`O&gt;]/8YWLY@&amp;R^O$GO.0M,`Z``A7?DXOBB$=\2&gt;USN9_-!!!!!</Property>
 	<Property Name="NI.Lib.Version" Type="Str">1.0.0.0</Property>
 	<Property Name="NI.LV.All.SourceOnly" Type="Bool">true</Property>
 	<Property Name="NI.SortType" Type="Int">3</Property>
@@ -22,11 +21,16 @@
 				<Item Name="Log Data Argument--cluster.ctl" Type="VI" URL="../Log Data Argument--cluster.ctl"/>
 				<Item Name="Initialize File Argument--cluster.ctl" Type="VI" URL="../Initialize File Argument--cluster.ctl"/>
 				<Item Name="Initialize File (Reply Payload)--cluster.ctl" Type="VI" URL="../Initialize File (Reply Payload)--cluster.ctl"/>
+				<Item Name="Prepare Argument--cluster.ctl" Type="VI" URL="../Prepare Argument--cluster.ctl"/>
+				<Item Name="Configure Argument--cluster.ctl" Type="VI" URL="../Configure Argument--cluster.ctl"/>
+				<Item Name="Request UI Display Argument--cluster.ctl" Type="VI" URL="../Request UI Display Argument--cluster.ctl"/>
+				<Item Name="Request UI Display (Reply Payload)--cluster.ctl" Type="VI" URL="../Request UI Display (Reply Payload)--cluster.ctl"/>
 			</Item>
 			<Item Name="Broadcast" Type="Folder">
 				<Item Name="Did Init Argument--cluster.ctl" Type="VI" URL="../Did Init Argument--cluster.ctl"/>
 				<Item Name="Status Updated Argument--cluster.ctl" Type="VI" URL="../Status Updated Argument--cluster.ctl"/>
 				<Item Name="Error Reported Argument--cluster.ctl" Type="VI" URL="../Error Reported Argument--cluster.ctl"/>
+				<Item Name="System Message Argument--cluster.ctl" Type="VI" URL="../System Message Argument--cluster.ctl"/>
 			</Item>
 		</Item>
 		<Item Name="Requests" Type="Folder">
@@ -38,10 +42,15 @@
 			<Item Name="Initialize File.vi" Type="VI" URL="../Initialize File.vi"/>
 			<Item Name="Log Data.vi" Type="VI" URL="../Log Data.vi"/>
 			<Item Name="Stop Logging.vi" Type="VI" URL="../Stop Logging.vi"/>
+			<Item Name="Prepare.vi" Type="VI" URL="../Prepare.vi"/>
+			<Item Name="Configure.vi" Type="VI" URL="../Configure.vi"/>
+			<Item Name="Request UI Display.vi" Type="VI" URL="../Request UI Display.vi"/>
 		</Item>
 		<Item Name="Start Module.vi" Type="VI" URL="../Start Module.vi"/>
 		<Item Name="Synchronize Module Events.vi" Type="VI" URL="../Synchronize Module Events.vi"/>
 		<Item Name="Obtain Broadcast Events for Registration.vi" Type="VI" URL="../Obtain Broadcast Events for Registration.vi"/>
+		<Item Name="Load Module.vi" Type="VI" URL="../Load Module.vi"/>
+		<Item Name="Obtain Default Broadcast Events.vi" Type="VI" URL="../Obtain Default Broadcast Events.vi"/>
 		<Item Name="Null Broadcast Events--constant.vi" Type="VI" URL="../Null Broadcast Events--constant.vi"/>
 	</Item>
 	<Item Name="Broadcasts" Type="Folder">
@@ -57,6 +66,7 @@
 		<Item Name="Update Module Execution Status.vi" Type="VI" URL="../Update Module Execution Status.vi"/>
 		<Item Name="Logging Stopped.vi" Type="VI" URL="../Logging Stopped.vi"/>
 		<Item Name="File Initialized.vi" Type="VI" URL="../File Initialized.vi"/>
+		<Item Name="System Message.vi" Type="VI" URL="../System Message.vi"/>
 	</Item>
 	<Item Name="Requests" Type="Folder">
 		<Property Name="NI.LibItem.Scope" Type="Int">2</Property>

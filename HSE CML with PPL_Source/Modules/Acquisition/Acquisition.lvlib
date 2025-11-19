@@ -1,7 +1,6 @@
 ﻿<?xml version='1.0' encoding='UTF-8'?>
-<Library LVVersion="24008000">
-	<Property Name="NI.Lib.Icon" Type="Bin">*!#!!!!!!!)!"1!&amp;!!!-!%!!!@````]!!!!"!!%!!!*2!!!*Q(C=\&gt;5`4BN"&amp;-@R(V'+N#\42::354\Z"L[##S\QLO!WJ@O!IH=!#HQ&amp;&amp;Z1U\QKOENIH7$(Z\PBB7V'%1!)52=TM,0:PZ]_(W772?PEE@62\6DH`MZ$&gt;(EO\/.^X/JT'[\XO$Y,^]@$J98R&gt;P[DU?+LR.@^R6+M?L=VGMR.@;]&gt;&amp;KO@@X#@_RYP?SXPZP]OXJ`TFPS\B4//,C*;UI$H..#\&lt;EDT*ETT*ETT*ATT)ATT)ATT)H&gt;T*H&gt;T*H&gt;T*D&gt;T)D&gt;T)D&gt;T)?S58O=B&amp;$CF:0&amp;EIG43:)/E-2=EJ]33?R*.Y_+L%EXA34_**0(22YEE]C3@R*"['+@%EHM34?")05X6*^EK/*`%QP1*0Y!E]A3@QM+1#4Q!)&amp;AMG$C;"I?"C]#(Q"*\!QU=&amp;HM!4?!*0Y/'S!E`A#4S"*`!QJ/^+&gt;-V9S@%QD2S0YX%]DM@R-,5=D_.R0)\(]&lt;#=()`D=2$/AM\E%/1-=DIY8RS0Y_'(()`D=4S/R`&amp;QK&gt;]B\TMT;M:+DM@Q'"\$9XA-$V0)]"A?QW.Y$!`4SP!9(M.D?!Q03]HQ'"\$9U#-26F?RG4'1+/4%2A?DP[U7,^,U387KV10L_KB6$VMKI&gt;)^8#I&lt;LLK:KJOEGLT6:OKWCT6*KB_/26;B6%NIBI]&gt;N3/]Z;WI;VJ+^K3NK$.;60;:"T[QBVXOZWWW[UWGYX7[\67KZ77S[57CY8G]\GGU[EGE]HB.@#&amp;?HABV(NJU&amp;G\``GZ$&gt;_`NPP,[T&lt;]O,E&lt;@FU.^(G$`]``Q,N2(X3["HPU'R'@D[9!!!!!</Property>
-	<Property Name="NI.Lib.SourceVersion" Type="Int">604012544</Property>
+<Library LVVersion="20008000">
+	<Property Name="NI.Lib.Icon" Type="Bin">)!#!!!!!!!)!"1!&amp;!!!-!%!!!@````]!!!!"!!%!!!*2!!!*Q(C=\&gt;5`4BN"&amp;-@R(V'+N#\42::354\Z"L[##S\QLO!WJ@O!IH=!#HQ&amp;&amp;Z1U\QKOENIH7$(Z\PBB7V'%1!)52=TM,0:PZ]_(W772?PEE@62\6DH`MZ$&gt;(EO\/.^X/JT'[\XO$Y,^]@$J98R&gt;P[DU?+LR.@^R6+M?L=VGMR.@;]&gt;&amp;KO@@X#@_RYP?SXPZP]OXJ`TFPS\B4//,C*;UI$H..#\&lt;EDT*ETT*ETT*ATT)ATT)ATT)H&gt;T*H&gt;T*H&gt;T*D&gt;T)D&gt;T)D&gt;T)?S58O=B&amp;$CF:0&amp;EIG43:)/E-2=EJ]33?R*.Y_+L%EXA34_**0(22YEE]C3@R*"['+@%EHM34?")05X6*^EK/*`%QP1*0Y!E]A3@QM+1#4Q!)&amp;AMG$C;"I?"C]#(Q"*\!QU=&amp;HM!4?!*0Y/'S!E`A#4S"*`!QJ/^+&gt;-V9S@%QD2S0YX%]DM@R-,5=D_.R0)\(]&lt;#=()`D=2$/AM\E%/1-=DIY8RS0Y_'(()`D=4S/R`&amp;QK&gt;]B\TMT;M:+DM@Q'"\$9XA-$V0)]"A?QW.Y$!`4SP!9(M.D?!Q03]HQ'"\$9U#-26F?RG4'1+/4%2A?DP[U7,^,U387KV10L_KB6$VMKI&gt;)^8#I&lt;LLK:KJOEGLT6:OKWCT6*KB_/26;B6%NIBI]&gt;N3/]Z;WI;VJ+^K3NK$.;60;:"T[QBVXOZWWW[UWGYX7[\67KZ77S[57CY8G]\GGU[EGE]HB.@#&amp;?HABV(NJU&amp;G\``GZ$&gt;_`NPP,[T&lt;]O,E&lt;@FU.^(G$`]``Q,N2(X3["HPU'R'@D[9!!!!!</Property>
 	<Property Name="NI.Lib.Version" Type="Str">1.0.0.0</Property>
 	<Property Name="NI.LV.All.SourceOnly" Type="Bool">true</Property>
 	<Property Name="NI.SortType" Type="Int">3</Property>
@@ -24,6 +23,10 @@
 				<Item Name="Calibrate DAQ Argument--cluster.ctl" Type="VI" URL="../Calibrate DAQ Argument--cluster.ctl"/>
 				<Item Name="Start Acquiring Argument--cluster.ctl" Type="VI" URL="../Start Acquiring Argument--cluster.ctl"/>
 				<Item Name="Start Acquiring (Reply Payload)--cluster.ctl" Type="VI" URL="../Start Acquiring (Reply Payload)--cluster.ctl"/>
+				<Item Name="Prepare Argument--cluster.ctl" Type="VI" URL="../Prepare Argument--cluster.ctl"/>
+				<Item Name="Configure Argument--cluster.ctl" Type="VI" URL="../Configure Argument--cluster.ctl"/>
+				<Item Name="Request UI Display Argument--cluster.ctl" Type="VI" URL="../Request UI Display Argument--cluster.ctl"/>
+				<Item Name="Request UI Display (Reply Payload)--cluster.ctl" Type="VI" URL="../Request UI Display (Reply Payload)--cluster.ctl"/>
 			</Item>
 			<Item Name="Broadcast" Type="Folder">
 				<Item Name="Did Init Argument--cluster.ctl" Type="VI" URL="../Did Init Argument--cluster.ctl"/>
@@ -33,6 +36,7 @@
 				<Item Name="Acquisition Stopped Argument--cluster.ctl" Type="VI" URL="../Acquisition Stopped Argument--cluster.ctl"/>
 				<Item Name="Data Updated Argument--cluster.ctl" Type="VI" URL="../Data Updated Argument--cluster.ctl"/>
 				<Item Name="Device Calibrated Argument--cluster.ctl" Type="VI" URL="../Device Calibrated Argument--cluster.ctl"/>
+				<Item Name="System Message Argument--cluster.ctl" Type="VI" URL="../System Message Argument--cluster.ctl"/>
 			</Item>
 		</Item>
 		<Item Name="Requests" Type="Folder">
@@ -44,10 +48,15 @@
 			<Item Name="Stop Acquiring.vi" Type="VI" URL="../Stop Acquiring.vi"/>
 			<Item Name="Calibrate DAQ.vi" Type="VI" URL="../Calibrate DAQ.vi"/>
 			<Item Name="Start Acquiring.vi" Type="VI" URL="../Start Acquiring.vi"/>
+			<Item Name="Prepare.vi" Type="VI" URL="../Prepare.vi"/>
+			<Item Name="Configure.vi" Type="VI" URL="../Configure.vi"/>
+			<Item Name="Request UI Display.vi" Type="VI" URL="../Request UI Display.vi"/>
 		</Item>
 		<Item Name="Start Module.vi" Type="VI" URL="../Start Module.vi"/>
 		<Item Name="Synchronize Module Events.vi" Type="VI" URL="../Synchronize Module Events.vi"/>
 		<Item Name="Obtain Broadcast Events for Registration.vi" Type="VI" URL="../Obtain Broadcast Events for Registration.vi"/>
+		<Item Name="Load Module.vi" Type="VI" URL="../Load Module.vi"/>
+		<Item Name="Obtain Default Broadcast Events.vi" Type="VI" URL="../Obtain Default Broadcast Events.vi"/>
 		<Item Name="Null Broadcast Events--constant.vi" Type="VI" URL="../Null Broadcast Events--constant.vi"/>
 	</Item>
 	<Item Name="Broadcasts" Type="Folder">
@@ -65,6 +74,7 @@
 		<Item Name="Acquisition Stopped.vi" Type="VI" URL="../Acquisition Stopped.vi"/>
 		<Item Name="Data Updated.vi" Type="VI" URL="../Data Updated.vi"/>
 		<Item Name="Device Calibrated.vi" Type="VI" URL="../Device Calibrated.vi"/>
+		<Item Name="System Message.vi" Type="VI" URL="../System Message.vi"/>
 	</Item>
 	<Item Name="Requests" Type="Folder">
 		<Property Name="NI.LibItem.Scope" Type="Int">2</Property>

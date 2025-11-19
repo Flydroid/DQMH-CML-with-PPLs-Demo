@@ -281,9 +281,9 @@
 				<Property Name="Bld_localDestDir" Type="Path">../builds/EXE/HSE CML with PPL_Exe</Property>
 				<Property Name="Bld_localDestDirType" Type="Str">relativeToCommon</Property>
 				<Property Name="Bld_previewCacheID" Type="Str">{49C5F9FD-8209-402E-AEA0-9B21B938002A}</Property>
-				<Property Name="Bld_version.build" Type="Int">26</Property>
+				<Property Name="Bld_version.build" Type="Int">27</Property>
 				<Property Name="Bld_version.major" Type="Int">1</Property>
-				<Property Name="Destination[0].destName" Type="Str">TEMPLATE.exe</Property>
+				<Property Name="Destination[0].destName" Type="Str">CML.exe</Property>
 				<Property Name="Destination[0].path" Type="Path">../builds/EXE/HSE CML with PPL_Exe/NI_AB_PROJECTNAME.exe</Property>
 				<Property Name="Destination[0].preserveHierarchy" Type="Bool">true</Property>
 				<Property Name="Destination[0].type" Type="Str">App</Property>
@@ -294,7 +294,7 @@
 				<Property Name="Destination[2].preserveHierarchy" Type="Bool">true</Property>
 				<Property Name="DestinationCount" Type="Int">3</Property>
 				<Property Name="Exe_iconItemID" Type="Ref">/My Computer/HSE CML with PPL_Config/Common/hampel-soft.ico</Property>
-				<Property Name="Source[0].itemID" Type="Str">{BC454806-5C98-4141-B850-52DE98E9B4F4}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{9212AEE2-884B-49A4-8E95-C560ED1F6BDD}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/My Computer/HSE CML with PPL_Source/startup.vi</Property>
@@ -326,7 +326,7 @@
 				<Property Name="TgtF_legalCopyright" Type="Str">Copyright © 2024 HAMPEL SOFTWARE ENGINEERING</Property>
 				<Property Name="TgtF_productName" Type="Str">EXE</Property>
 				<Property Name="TgtF_targetfileGUID" Type="Str">{947E0E08-F69E-493B-ACF3-C97F3B3C44B7}</Property>
-				<Property Name="TgtF_targetfileName" Type="Str">TEMPLATE.exe</Property>
+				<Property Name="TgtF_targetfileName" Type="Str">CML.exe</Property>
 				<Property Name="TgtF_versionIndependent" Type="Bool">true</Property>
 			</Item>
 			<Item Name="EXE_Clean" Type="EXE">
